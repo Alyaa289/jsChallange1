@@ -177,3 +177,69 @@
 // }
 
 //16
+// var amount = Number(window.prompt("Enter the amount of money :"));
+// var tax = amount * 0.1;
+// var total = amount + tax;
+// var discount = 0;
+// if (total > 100) {
+//   discount = Math.floor(total * 0.05);
+//   total = Math.round(amount - discount + tax);
+// } else {
+//   total = Math.round(amount + tax);
+// }
+// console.log(
+//   `"Subtotal: $${amount}, Tax: $${tax}, Discount: $${discount}, Final: $${total}`,
+// );
+
+//17
+// var operation = window.prompt("choose (1:Balance, 2:Withdraw, 3:Deposit)");
+// balance = 500;
+// var amount = 0;
+// switch (operation) {
+//   case "1":
+//     console.log(`"Your balance is:${balance}`);
+//     break;
+//   case "2":
+//     amount = Number(window.prompt("Enter the amount of money :"));
+//     if (balance >= amount) {
+//       balance -= amount;
+//       console.log(`"Withdrew $${amount}. New balance: $${balance}`);
+//     } else {
+//       console.log("Insufficient balance");
+//     }
+//     break;
+//   case "3":
+//     amount = Number(window.prompt("Enter the amount of money :"));
+//     balance += amount;
+//     console.log(`"Deposited $${amount}. New balance: $${balance}`);
+//     break;
+//   default:
+//     console.log("unknown operation");
+// }
+
+//18
+
+// for (var i = 1; i < 100; i++) {
+//   var x = "";
+//   if (i % 3 == 0 && i % 5 == 0) {
+//     x = "FizzBuzz";
+//   } else if (i % 3 == 0) {
+//     x = "Fizz";
+//   } else if (i % 5 == 0) {
+//     x = "Buzz";
+//   } else {
+//     x = i;
+//   }
+//   console.log(x);
+// }
+
+//19
+
+//20
+// let num = window.prompt("Enter a number:");
+// let sum = 0;
+
+// for(var i=0 ;i<num.length;i++){
+//     sum+= +num[i]
+// }
+// console.log(`Sum of digits: ${sum}`)

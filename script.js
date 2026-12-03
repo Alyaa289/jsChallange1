@@ -74,7 +74,7 @@
 
 //7
 // var num = Number(window.prompt("Enter a number:"));
-// for(var i=1;i<13;i++){
+// for(var i=1;i<11;i++){
 //     var result=num*i;
 //     console.log(`${num} x ${i} = ${result}`)
 // }
@@ -234,6 +234,17 @@
 // }
 
 //19
+let rows = Number(window.prompt("Enter the number of rows"));
+
+for (let i = 1; i <= rows; i++) {
+    let stars = "";
+
+    for (let j = 1; j <= i; j++) {
+        stars += "*";
+    }
+
+    console.log(stars);
+}
 
 //20
 // let num = window.prompt("Enter a number:");
